@@ -21,7 +21,7 @@ jobs:
 
   run-managed-workflow:
     if: github.event.pull_request.head.repo.fork == false
-    uses: Azure/azure-verified-modules-tools/.github/workflows/terraform-module.yml@main
+    uses: Azure/azure-verified-modules-tools/.github/workflows/terraform-module.yml@983ce111aba284db490dfca4a9947638c8102f7b # main
     name: run managed workflow
     secrets: inherit
     permissions:
